@@ -17,6 +17,7 @@ void setup () {
   
 }
 
+
 void loop () {
 
   digitalWrite (LED_BUILTIN, HIGH);
@@ -29,6 +30,10 @@ void loop () {
   
 }
 
+![WhatsApp Image 2025-10-17 at 21 32 57](https://github.com/user-attachments/assets/7e7b5936-c0cc-409a-9daa-4be0cc5b000f)
+
+
+https://github.com/user-attachments/assets/6170621e-4784-463b-80ae-0ba2e4a76358
 
 
 ## ✅ Parte 2 — Blink Externo Tinkercad
