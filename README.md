@@ -29,7 +29,7 @@ void loop () {
   
 }
 
-![Montagem do circuito](docs/montagem.jpg)
+
 
 ## ✅ Parte 2 — Blink Externo Tinkercad
 
@@ -42,7 +42,7 @@ const int LED_PIN = 6;
 const unsigned long ON_MS  = 500;
 
 const unsigned long OFF_MS = 500;
-
+  
 void setup() {
 
   pinMode(LED_PIN, OUTPUT);
@@ -63,17 +63,3 @@ void loop() {
   
 }
 
-
-## ✅ Evidências (Parte 2)
-- Protoboard + LED off-board + resistor + Arduino UNO montados
-- Simulação executando sem erros (LED piscando)
-
-## 🧪 Como reproduzir
-1. Abra o link do Tinkercad e clique em **Start Simulation**.
-2. Pino usado no LED: **D6**
-
-## 💡 Código (resumo)
-```cpp
-const int LED_PIN = 6;
-void setup(){ pinMode(LED_PIN, OUTPUT); }
-void loop(){ digitalWrite(LED_PIN, HIGH); delay(500); digitalWrite(LED_PIN, LOW); delay(500); }
